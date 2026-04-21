@@ -1,0 +1,5 @@
+interface:
+  display_name: "GMT Plot"
+  short_description: "Create and debug GMT 6.4 plotting workflows."
+  default_prompt: "Use $gmt-plot to create a GMT 6.4 map or debug an existing GMT plotting script."
+
